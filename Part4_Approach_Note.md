@@ -1,0 +1,7 @@
+# Part 4 — Approach Note (Bonus)
+
+For 10,000+ pages, I would move from a single-page synchronous scraper to a queue-based extraction pipeline. URLs would be stored in a job queue, fetched by workers with per-domain rate limits, and cached so the same page is not repeatedly downloaded. I would first classify pages as accessible, blocked, broken, PDF, or HTML and then run site-specific extraction rules where possible. Structured metadata such as JSON-LD, tables and labelled sections would be preferred before falling back to general HTML parsing.
+
+The first things likely to break at scale are inconsistent website structures, JavaScript-rendered content, rate limits, robots.txt restrictions, changed page layouts and duplicate URLs. I would therefore log every request and extraction result, retain the source URL and raw page snapshot where permitted, and send low-confidence records to a review queue instead of silently publishing them.
+
+For LLM-assisted parsing, I would never trust the generated value by itself. I would require the model to return the extracted value together with an exact source span or supporting DOM text. A validation layer would then compare numbers, currencies, dates and enums against the source. Any numeric value without supporting evidence, or any value that conflicts with the source, would be rejected or sent for human review. This keeps the LLM useful for messy pages without allowing plausible hallucinations into the dataset.

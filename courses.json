@@ -1,0 +1,96 @@
+[
+  {
+    "courseName": "Advanced Engineering Management (Dubai) MSc",
+    "universityName": "University of Birmingham Dubai",
+    "campusName": "Dubai",
+    "courseLevel": "Masters",
+    "courseSubDiscipline": null,
+    "courseTaughtLanguages": null,
+    "attendanceType": "FULL-TIME",
+    "duration": "1 year full-time; 2 years part-time",
+    "durationInMonths": 12,
+    "firstYearTuitionFees": {
+      "currency": "AED",
+      "amount": 155483
+    },
+    "totalTuitionFee": null,
+    "applicationFeeWaived": null,
+    "applicationFeeAmount": null,
+    "courseURL": "https://www.birmingham.ac.uk/dubai/study/postgraduate/subjects/engineering-courses/advanced-engineering-management-msc",
+    "internationalApplicationDeadline": null,
+    "domesticApplicationDeadline": null,
+    "intakeYears": null,
+    "entry_requirements": "2:2 Honours degree",
+    "requiredDocuments": null,
+    "courseDescription": "Become a leader in global engineering with our Advanced Engineering Management course. Our programme will boost your career potential, opening up a world of possibilities in senior and specialist roles. Step up into an engineering management position with our advanced training. You’ll develop expertise in project, systems and operations management. Become a leader in global engineering with our Advanced Engineering Management course. Our programme will boost your career potential, opening up a world of possibilities in senior and specialist roles.",
+    "careerOpportunities": "With a Masters in Advanced Engineering Management, you can pursue various roles that combine engineering expertise with management skills. Some potential career options are Engineering Manager, Project Manager, Operations Manager, Product Development Manager, Consultant, Technical Director and Quality Assurance Manager. You can expect to find roles across industries such as manufacturing, construction, energy, aerospace, automotive, and technology",
+    "acceptanceRate": null,
+    "sourceUrl": "https://www.birmingham.ac.uk/dubai/study/postgraduate/subjects/engineering-courses/advanced-engineering-management-msc",
+    "lastVerifiedDate": "2026-08-18"
+  },
+  {
+    "courseName": "Construction Management (Dubai) MSc",
+    "universityName": "University of Birmingham Dubai",
+    "campusName": "Dubai",
+    "courseLevel": "Masters",
+    "courseSubDiscipline": null,
+    "courseTaughtLanguages": null,
+    "attendanceType": "FULL-TIME",
+    "duration": "1 year full-time; 2 years part-time",
+    "durationInMonths": 12,
+    "firstYearTuitionFees": {
+      "currency": "AED",
+      "amount": 155483
+    },
+    "totalTuitionFee": null,
+    "applicationFeeWaived": null,
+    "applicationFeeAmount": null,
+    "courseURL": "https://www.birmingham.ac.uk/dubai/study/postgraduate/subjects/engineering-courses/construction-management-msc",
+    "internationalApplicationDeadline": null,
+    "domesticApplicationDeadline": null,
+    "intakeYears": null,
+    "entry_requirements": "2:2 Honours degree",
+    "requiredDocuments": null,
+    "courseDescription": "Take a leading role in construction management around the globe. Our programme will boost your career potential in the engineering and the built environment industries. With advanced training in technical and management key skills, this course will prepare you to move into more senior or specialist roles. You’ll be ready to tackle the challenges facing the construction industry of the future.",
+    "careerOpportunities": "Upon graduation, you can choose to begin or resume a career in construction management. You'll be able to deal with complex issues and communicate your conclusions clearly to specialist and non-specialist audiences. You'll be self-motivated, able to act autonomously and will have the qualities and transferable skills necessary to exercise initiative and personal responsibility. You'll display a high level of numeracy and display skills in problem solving, research, team working, and communication and information technology, which will equip you for a successful career outside as well as within the construction industry.",
+    "acceptanceRate": null,
+    "sourceUrl": "https://www.birmingham.ac.uk/dubai/study/postgraduate/subjects/engineering-courses/construction-management-msc",
+    "lastVerifiedDate": "2026-08-18"
+  },
+  {
+    "courseName": "Artificial Intelligence (AI) and Machine Learning (Dubai) MSc",
+    "universityName": "University of Birmingham Dubai",
+    "campusName": "Dubai",
+    "courseLevel": "Masters",
+    "courseSubDiscipline": null,
+    "courseTaughtLanguages": null,
+    "attendanceType": "FULL-TIME",
+    "duration": "1 year full-time, 2 years part-time",
+    "durationInMonths": 12,
+    "firstYearTuitionFees": {
+      "currency": "AED",
+      "amount": 174509
+    },
+    "totalTuitionFee": null,
+    "applicationFeeWaived": null,
+    "applicationFeeAmount": null,
+    "courseURL": "https://www.birmingham.ac.uk/dubai/study/postgraduate/subjects/computer-science-courses/artificial-intelligence-and-machine-learning-msc",
+    "internationalApplicationDeadline": null,
+    "domesticApplicationDeadline": null,
+    "intakeYears": [
+      {
+        "year": 2026,
+        "month": [
+          "September"
+        ]
+      }
+    ],
+    "entry_requirements": "A 2:1 Honours degree in a numerate discipline",
+    "requiredDocuments": null,
+    "courseDescription": "Take your career to new heights in the rapidly evolving domain of artificial intelligence and machine learning. As rapid advances change our world, get prepared for a range of exciting global roles. Discover what the current state of artificial intelligence and machine learning techniques can accomplish and get ready for a range of in-demand careers. With your mathematical background, our course will open up a world of opportunity in roles such as machine learning engineer, research scientist, quantitative/data analyst, computer vision engineer or tech consultant.",
+    "careerOpportunities": "You can expect to enter a variety of roles such as Machine Learning Engineer, AI Developer, Research Scientist, Technology Consultant, Computer Vision Engineer and Data Scientist. You may also decide to pursue a career in academia, engaging in teaching, research, or technology development. Given the growing demand for AI and Machine Learning expertise, your career prospects are strong, with excellent opportunities to secure employment in this dynamic field. Benefit from the prestige of a degree from a leading World Class University, making you attractive to companies in the engineering, finance, consultancy and commerce sectors worldwide. You could go on to work for global companies such as Google, Microsoft, Apple, IBM, Goldman Sachs, HSBC, Sony or Samsung. Dubai is an exciting global city with a rapidly developing economy, actively embracing digitisation and artificial intelligence for various sectors. With your Data Science degree, you can work for companies such as RTA, Deloitte, Dubai Airports, Noon and DEWA.",
+    "acceptanceRate": null,
+    "sourceUrl": "https://www.birmingham.ac.uk/dubai/study/postgraduate/subjects/computer-science-courses/artificial-intelligence-and-machine-learning-msc",
+    "lastVerifiedDate": "2026-08-18"
+  }
+]

@@ -1,0 +1,26 @@
+{
+  "universityName": "University of Birmingham Dubai",
+  "universityType": null,
+  "universityWebsite": "https://www.birmingham.ac.uk/dubai",
+  "universityInfo": "Founded as the UK’s first civic University, the original ‘redbrick', we have evolved into a leading global institution, spanning international offices, our Birmingham campus, and now the first global top 100 British university to open a campus in Dubai. Located in the heart of Academic City, our new state-of-the-art Dubai campus reflects the rich history of our UK campus. It visually fuses the history and stature of our Edgbaston campus with all the heritage, tradition, and beauty of Arabic culture and architecture. Home to up to 3,000 students, it’s also a meeting place for Birmingham alumni in the region and a business engagement hub for the local community. At the University of Birmingham Dubai, our people are at the heart of everything we do. From world-class academics to dedicated support staff and talented students from around the globe, our campus is a place where diverse perspectives come together to shape a truly international learning experience.",
+  "countryName": "United Arab Emirates",
+  "stateName": null,
+  "cityName": "Dubai",
+  "addressLine1": "Dubai International Academic City",
+  "qsRanking": null,
+  "theRanking": null,
+  "usRanking": null,
+  "courseLevel": [
+    "Postgraduate research",
+    "Postgraduate taught",
+    "Undergraduate"
+  ],
+  "OpenIntakesYears": null,
+  "OpenIntakesMonths": null,
+  "TotalEstimatedPerYearText": null,
+  "applicationFeeWaived": null,
+  "logoImage": "https://www.birmingham.ac.uk/Images/logos/uob/uob-dubai-logo-light.svg",
+  "bannerImage": "https://www.birmingham.ac.uk/siteelements/images/university-of-birmingham.jpg?q=80&f=webp&q=80&f=webp",
+  "sourceUrl": "https://www.birmingham.ac.uk/dubai/about",
+  "lastVerifiedDate": "2026-08-18"
+}
